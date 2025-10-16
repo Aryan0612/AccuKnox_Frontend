@@ -1,0 +1,48 @@
+React Dashboard App - Setup Instructions
+==============================================
+
+📋 Prerequisites
+----------------
+1. Install Node.js (LTS version) from: https://nodejs.org
+   - During installation, check "Add to PATH".
+   - After installing, open Command Prompt and verify installation:
+     node -v
+     npm -v
+   (You should see version numbers, e.g. v20.x.x and 10.x.x)
+
+2. Install a Code Editor (recommended: Visual Studio Code)
+   https://code.visualstudio.com/
+
+💻 Steps to Run the Application Locally
+--------------------------------------
+1. Open Command Prompt or VS Code terminal.
+
+2. Create a new React project using Create React App:
+   npx create-react-app dashboard-app
+
+3. Move into your project folder:
+   cd dashboard-app
+
+4. Install the required dependencies:
+   npm install @reduxjs/toolkit react-redux uuid
+
+5. Extract files from GitHub link
+
+6. Once all files are added, save your project.
+
+7. Start the development server:
+    npm start
+
+8. Open your browser and go to:
+    http://localhost:3000
+
+You should see your Dynamic Dashboard App running locally!
+
+🧩 Features
+------------
+- Displays categories and widgets loaded from a JSON file.
+- Add or remove widgets dynamically.
+- Add new categories.
+- Global search to find widgets.
+- Uses Redux Toolkit for state management.
+

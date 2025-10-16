@@ -1,0 +1,24 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": "w-1", "name": "Summary", "text": "Summary details here" },
+        { "id": "w-2", "name": "Top Risks", "text": "Risk details here" }
+      ]
+    },
+    {
+      "id": "cat-2",
+      "name": "Developer Dashboard",
+      "widgets": [
+        { "id": "w-3", "name": "Open Issues", "text": "Open issues list here" }
+      ]
+    }
+  ],
+  "allWidgets": [
+    { "id": "w-1", "name": "Summary", "text": "Summary details here", "categoryId": "cat-1" },
+    { "id": "w-2", "name": "Top Risks", "text": "Risk details here", "categoryId": "cat-1" },
+    { "id": "w-3", "name": "Open Issues", "text": "Open issues list here", "categoryId": "cat-2" }
+  ]
+}
